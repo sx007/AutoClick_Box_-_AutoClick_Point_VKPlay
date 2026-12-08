@@ -8,9 +8,9 @@
 // @description:ru  Скрипт помогает автоматически принимать (получать) VKPlay Бокс и Баллов канала
 // @homepage        https://openuserjs.org/scripts/sx007/
 // @icon            https://static.vkplay.live/static/favicon.png?v=
-// @updateURL       https://openuserjs.org/meta/sx007/AutoClick_Box_+_AutoClick_Point_VKPlay.meta.js
-// @downloadURL     https://openuserjs.org/install/sx007/AutoClick_Box_+_AutoClick_Point_VKPlay.user.js
-// @supportURL      https://openuserjs.org/scripts/sx007/AutoClick_Box_+_AutoClick_Point_VKPlay/issues
+// @updateURL       https://github.com/sx007/AutoClick_Box_-_AutoClick_Point_VKPlay/raw/refs/heads/main/AutoClick_Box_+_AutoClick_Point_VKPlay.user.js
+// @downloadURL     https://github.com/sx007/AutoClick_Box_-_AutoClick_Point_VKPlay/raw/refs/heads/main/AutoClick_Box_+_AutoClick_Point_VKPlay.user.js
+// @supportURL      https://github.com/sx007/AutoClick_Box_-_AutoClick_Point_VKPlay/issues
 // @match           https://vkplay.live/*
 // @match           *://*.vkplay.live/*
 // @match           *://vkplay.live/*
@@ -23,7 +23,7 @@
 // @run-at          document-end
 // @grant           none
 // @license         MIT
-// @copyright       2025, sx007 (https://openuserjs.org/users/sx007)
+// @copyright       2025, sx007 (https://github.com/sx007)
 // ==/UserScript==
 
 (function () {
