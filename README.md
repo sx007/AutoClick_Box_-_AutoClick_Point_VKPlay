@@ -11,6 +11,15 @@
 
 ***
 
+
+| Инструкция (RU) | Instructions (EN) |
+| --- | --- |
+| - Заходим на канал, где включен VKPlay Бокс. | - We go to the channel where VKPlay Box is enabled. |
+| - Запускаем трансляцию онлайн с отображением чата. | - We start the broadcast online with the chat display. |
+| - Когда настанет время и появится уведомление VKPlay Бокс под чатом, скрипт автоматически нажмёт на иконку дропса (бокса). | - When the time comes and the VKPlay Box notification appears under the chat, the script will automatically click on the drop (box) icon. |
+
+***
+
 <details>
 <summary>Установка в Tampermonkey</summary>
 
@@ -35,13 +44,8 @@ https://raw.githubusercontent.com/sx007/Userscript_Twitch_Drop_Auto_Claim/refs/h
 
 ***
 
-| Инструкция (RU) | Instructions (EN) |
-| --- | --- |
-| - Заходим на канал, где включен VKPlay Бокс. | - We go to the channel where VKPlay Box is enabled. |
-| - Запускаем трансляцию онлайн с отображением чата. | - We start the broadcast online with the chat display. |
-| - Когда настанет время и появится уведомление VKPlay Бокс под чатом, скрипт автоматически нажмёт на иконку дропса (бокса). | - When the time comes and the VKPlay Box notification appears under the chat, the script will automatically click on the drop (box) icon. |
 
-***
+
 
 # Список изменений:
 __16-02-2025__ (версия 0.2.2)
