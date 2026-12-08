@@ -9,6 +9,8 @@
 | - Автоматически нажимает кнопку принятия дропса (бокса) и баллов канала под чатом на платформе VKPlay. | - Automatically presses the drop (box) and points channel acceptance button under the chat on the VKPlay platform. |
 
 
+
+
 <details>
 <summary>Установка в Tampermonkey</summary>
 
@@ -26,6 +28,8 @@ https://raw.githubusercontent.com/sx007/Userscript_Twitch_Drop_Auto_Claim/refs/h
 и нажмите Установить.
 4. Подтвердите установку на открывшейся странице.
 </details>
+
+
 
 
 
