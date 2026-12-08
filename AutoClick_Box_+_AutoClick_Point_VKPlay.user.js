@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name            AutoClick Box + AutoClick Point VKPlay
 // @name:ru         Автокликер Боксов и Баллов канала VKPlay
-// @namespace       https://openuserjs.org/scripts/sx007/AutoClick_Box_+_AutoClick_Point_VKPlay
+// @namespace       https://github.com/sx007/AutoClick_Box_-_AutoClick_Point_VKPlay
 // @version         0.2.2
 // @author          sx007 (Хлибец Иван)
 // @description     The script helps to automatically accept VKPlay Box and Point channel
