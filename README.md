@@ -1,5 +1,6 @@
-# AutoClick_Box_-_AutoClick_Point_VKPlay
-Автокликер Боксов и Баллов канала VKPlay (AutoClick Box + AutoClick Point VKPlay)
+# Автокликер Боксов и Баллов канала VKPlay (AutoClick Box + AutoClick Point VKPlay)
+
+Проект был перенесён из [https://openuserjs.org/scripts/sx007/Twitch_Drop_Auto_Claim](https://openuserjs.org/scripts/sx007/AutoClick_Box_+_AutoClick_Point_VKPlay)
 
 <img src="https://i.imgur.com/3PgkBL9.gif" alt="Example 1" /> <img src="https://i.imgur.com/TBQUAeG.gif" alt="Example 2" />
 
