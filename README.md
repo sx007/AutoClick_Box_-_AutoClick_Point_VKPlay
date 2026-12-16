@@ -24,14 +24,14 @@
 
 Способ 1: Прямая ссылка
 
-[Прямая ссылка на скрипт](https://raw.githubusercontent.com/sx007/Userscript_Twitch_Drop_Auto_Claim/refs/heads/main/Twitch_Drop_Auto_Claim.user.js)
+[Прямая ссылка на скрипт](https://github.com/sx007/AutoClick_Box_-_AutoClick_Point_VKPlay/raw/refs/heads/main/AutoClick_Box_+_AutoClick_Point_VKPlay.user.js)
 
 Способ 2: Импорт через панель управления
 1. Нажмите на иконку Tampermonkey в браузере и выберите Панель управления.
 2. Перейдите во вкладку Утилиты.
 3. В блоке Импорт по URL вставьте ссылку на скрипт 
 ```
-https://raw.githubusercontent.com/sx007/Userscript_Twitch_Drop_Auto_Claim/refs/heads/main/Twitch_Drop_Auto_Claim.user.js
+https://github.com/sx007/AutoClick_Box_-_AutoClick_Point_VKPlay/raw/refs/heads/main/AutoClick_Box_+_AutoClick_Point_VKPlay.user.js
 ```
 и нажмите Установить.
 4. Подтвердите установку на открывшейся странице.
